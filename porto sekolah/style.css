@@ -1,0 +1,304 @@
+html{
+    scroll-padding-top: 200px;
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: aliceblue;
+}
+
+.kesatu{
+    display: flex;
+    justify-content: center;
+    margin-top: 120px;
+    height: 48vh;
+    align-items: center;
+    
+}
+
+.kedua{
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    font-size: 50px;
+    padding: 90px;
+}
+
+.kedua h2{
+    border-bottom:black solid;
+    
+}
+
+.pertama{
+    display: flex;
+    flex-direction: row-reverse;
+    background-color: black;
+    border-radius: 50px;
+    margin-top: 45px;
+    color: wheat;
+    gap: 20px;
+    padding-right: 15px;
+}
+
+.ketiga{
+    margin-bottom: 50px;
+    padding-top: 50px;
+    height: 100vh;
+}
+.ketiga .perdua{
+    width: 150px;
+    margin: 20px ;
+    margin-top: 30px;
+    border-radius: 25px;
+    display: flex;
+    box-shadow: -11px 16px 11px 5px rgba(0, 0, 0, 0.582);
+}
+
+.keempat{
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 15px;
+
+}
+
+.keempat p{
+    display: flex;
+    align-items: center;
+}
+
+/* header */
+.main-header{
+    background-color:rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur (10px);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #ddd;
+}
+
+.main-header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.logo{
+     text-decoration: none;
+     font-size: 24px;
+     font-weight: 600;
+     color: black;    
+     width: 70px;
+
+}
+
+.main-nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+
+.main-nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    padding: 4px 6px;
+    transition: color 0.3s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-nav a:hover{
+    color: rgb(102, 102, 219);
+}
+
+/* phospor */
+.logo2 {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo2 a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    transition: 0.3s ease-in-out;
+}
+
+/* logo */
+
+.container img{
+    height: 15vh;
+    width: 15vh;
+}
+
+/* kemampuan */
+
+.features-section{
+    background-color: aliceblue;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.section-title{
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 60px;
+}
+
+.features-grid{
+    display: flex;
+    gap: 30px;
+}
+
+.features-card{
+    background-color: whitesmoke;
+    padding: 40px;
+    border-radius: 20px;
+    flex: 1;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+.features-card:hover{
+    transform: translatey(-10px);
+    box-shadow: 0 4px 8px rgba (0, 0, 0,  0.01);
+}
+
+.features-icon{
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+.features-card h3{
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.features-card p{
+    font-size: 16px;
+    color: #6e6e73;
+}
+
+
+
+/* kakian */
+
+.kakian{
+    background-color: azure;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row-reverse;
+    gap: 50px;
+    padding-top: 25px;
+}
+
+.kakian img {
+    width: 25px; ;
+}
+
+/* persenan */
+    
+.persen{
+    text-align: center;
+}
+
+.bar{
+    width: 250px;
+    height: 25px;
+    background: green;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 11px;
+}
+
+.proges{
+    height: 100%;
+    background: #ddd;
+    transition: width 0.3s;
+}
+
+/* bagian js */
+
+.kartu{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+    padding-bottom: 45px;
+}
+
+/* persenan */
+.bungkus {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding-top: 25px;
+}
+
+h4 {
+    margin-top: 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #333;
+}
+
+.kotak-skill {
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.judul-skill {
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #444;
+    font-size: 14px;
+}
+
+.garis {
+    width: 100%;
+    background: #e1e5ea;
+    border-radius: 6px;
+    overflow: hidden;
+    height: 12px;
+}
+
+.isi {
+    height: 100%;
+    background: #4b8cf5;
+    width: 0%;
+    border-radius: 6px;
+    transition: 0.8s ease;
+}
+
+.kakian p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* perkenalan */
+.judul {
+    text-align: center;
+}
+
+.gambar img{
+    height: 15vh;
+    width: 15vh;
+    border-radius: 15px;
+    display: flex;
+    gap: 25px;
+}
